@@ -32,3 +32,13 @@
 `data = {
   ...
 } `
+
+**Giden Veri Yapısı**
+
+`data = {
+  status : true / false,
+  check_data : IP
+  given_error : 'Expired Time Error' / 'Access Error'
+  ...
+} `
+
